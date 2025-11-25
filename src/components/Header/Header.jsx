@@ -1,7 +1,7 @@
-import { Layout, Typography } from 'antd'
-import styles from './Header.module.css'
+import { Layout, Typography } from 'antd';
+import styles from './Header.module.css';
 
-const { Title } = Typography
+const { Title } = Typography;
 
 const Header = () => {
   return (
@@ -15,7 +15,7 @@ const Header = () => {
         </div>
       </div>
     </Layout.Header>
-  )
-}
+  );
+};
 
-export default Header
+export default Header;
